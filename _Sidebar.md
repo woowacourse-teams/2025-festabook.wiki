@@ -8,6 +8,6 @@
 
 ## 🔓 Backend
 
-- [🛠 BE 컨벤션]()
+- [🛠 BE 컨벤션](https://github.com/woowacourse-teams/2025-festabook/wiki/%5BBE%5D-%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🤖 Android
