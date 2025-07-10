@@ -16,17 +16,14 @@ calculateTotalPrice();
 calcTP()
 ```
 
-### `final` 키워드 사용 정책
+### final 키워드 사용 규칙
 
 - **필드 변수를 제외하고는 사용하지 않는다.**
 
 | 구분 | 내용 |
-| --- | --- |
-| 장점 | - 변수의 불변성 보장- 코드의 안정성 향상 |
-| 단점 | - 가독성 저하 (특히 한 줄에 여러 개 있을 경우)
-- Kotlin 도입 시 `val`, `var`로 대체 예정
-- 불필요한 코드리뷰 비용 증가
-- 줄바꿈 시 시각적 노이즈 증가 |
+|------|------|
+| 장점 | - 변수의 불변성 보장<br>- 코드의 안정성 향상 |
+| 단점 | - 가독성 저하 (특히 한 줄에 여러 개 있을 경우)<br>- Kotlin 도입 시 `val`, `var`로 대체 예정<br>- 불필요한 코드리뷰 비용 증가 |
 
 ### 어노테이션 순서
 
@@ -48,8 +45,8 @@ public class PlaceController { ... }
 ```java
 
 public PlaceResponse a(String b, String c){
-		System.out.println(b);
-		System.out.println(c);
+    System.out.println(b);
+    System.out.println(c);
 }
 ```
 
@@ -72,7 +69,6 @@ public PlaceResponse a(String b, String c){
 
 ### 패키지 구조
 
-- 아래 예시를 따라서 작성
 - **도메인 기준 분리**
 - **레이어 구분**
     
@@ -85,11 +81,12 @@ public PlaceResponse a(String b, String c){
     - exception // 예외
     - dto // dto
     ```
-    
 
 ### 예외 처리
 
 - 최상위 예외 `BusinessException` 를 각 도메인에서 상속한 커스텀 예외를 만들어 사용
+
+<br>
 
 # Controller 컨벤션
 
@@ -127,12 +124,7 @@ public ResponseEntity<List<Place>> searchPlaces(
 }
 ```
 
-### 어노테이션 순서
-
-아래 순서를 반드시 지키고 같은 분야에서는 글로벌 어노테이션 순서를 따를 것.
-
-- 상단에 컨트롤러 관련 어노테이션
-- 하단에 스웨거 관련 어노테이션
+<br>
 
 # API 문서 컨벤션
 
@@ -142,6 +134,8 @@ public ResponseEntity<List<Place>> searchPlaces(
 | --- | --- |
 | 작성 대상 | Controller, DTO만 작성 (인터페이스 분리하지 않음) |
 | 작성 방식 | `@Tag`, `@Operation` 사용 |
+
+<br>
 
 # DTO 컨벤션
 
@@ -160,6 +154,8 @@ public ResponseEntity<List<Place>> searchPlaces(
 | DTO 선언 방식 | `record` 사용으로 통일 |
 | 필드 개행 여부 | 각 필드마다 줄바꿈하여 선언 |
 | 정적 팩토리 메서드 | DTO 내부에서 `정팩메` 사용 |
+
+<br>
 
 # Entity 컨벤션
 
@@ -193,6 +189,8 @@ public ResponseEntity<List<Place>> searchPlaces(
 | --- | --- |
 | Repository 클래스 명 | **`~JpaRepository`** 로 통일 (`ex. PlaceJpaRepository`) |
 
+<br>
+
 # 테스트 코드 컨벤션
 
 
@@ -214,11 +212,11 @@ public ResponseEntity<List<Place>> searchPlaces(
 | `@Nested` 사용 여부 | 모든 계층(Service, Repository, 인수 테스트)에 사용 |
 | `Nested` 클래스명 | 대상 메서드명 그대로 (`class getEventDays`) |
 | 테스트 메서드명 | 클래스: 명사, 메서드: 동사 |
-| 예시 | - `성공`
-- `성공 - 조건`
-- `예외 - 사유` |
+| 예시 | - `성공`<br> - `성공 - 조건` <br> - `예외 - 사유` |
 | 테스트 결과 값, 기댓값 변수 네이밍 (when 절) | expected - result |
 | 모킹 | mock() 메서드 대신 `@Mock`, `@InjectMock` 사용 |
+
+<br>
 
 # application 설정 정보 컨벤션
 
@@ -243,6 +241,8 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 - 처음에는 .env로 관리하고
 - 이후 Spring Cloud Config 고려
+
+<br>
 
 # 기술 스택 유지 전략
 
