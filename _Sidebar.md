@@ -11,3 +11,7 @@
 - [🛠 BE 컨벤션](https://github.com/woowacourse-teams/2025-festabook/wiki/%5BBE%5D-%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🤖 Android
+
+- [🛠 AN 컨벤션](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%9B%A0-AN-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [👀 코드 리뷰 프로세스](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%91%80-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
+- [🔗 사용 기술 및 버전](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%94%97-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EB%B0%8F-%EB%B2%84%EC%A0%84)
