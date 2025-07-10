@@ -1,4 +1,4 @@
-## 글로벌 코드 컨벤션
+## ✅ 글로벌 코드 컨벤션
 
 ### Enum 네이밍
 
@@ -88,7 +88,7 @@ public PlaceResponse a(String b, String c){
 
 <br>
 
-## Controller 컨벤션
+## ✅ Controller 컨벤션
 
 ### 응답 컨벤션
 
@@ -126,7 +126,7 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 <br>
 
-## API 문서 컨벤션
+## ✅ API 문서 컨벤션
 
 ### Swagger
 
@@ -137,7 +137,7 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 <br>
 
-# DTO 컨벤션
+## ✅ DTO 컨벤션
 
 ### 네이밍
 
@@ -157,7 +157,7 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 <br>
 
-## Entity 컨벤션
+## ✅ Entity 컨벤션
 
 
 ### Equals HashCode 여부
@@ -191,7 +191,7 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 <br>
 
-## 테스트 코드 컨벤션
+## ✅ 테스트 코드 컨벤션
 
 
 ### 작성 대상 유형
@@ -218,15 +218,15 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 <br>
 
-## application 설정 정보 컨벤션
-
+## ✅ application 설정 정보 컨벤션
 
 ### 설정 파일 포맷
 
 - `application.yml` 사용 (vs properties는 사용하지 않음)
 
-## 운영/테스트 환경 컨벤션
+<br>
 
+## ✅ 운영/테스트 환경 컨벤션
 
 ### 환경 분리 전략
 
@@ -244,7 +244,7 @@ public ResponseEntity<List<Place>> searchPlaces(
 
 <br>
 
-## 기술 스택 유지 전략
+## ✅ 기술 스택 유지 전략
 
 - **1단계**: 기능 구현 우선
 - **2단계**: 이후 리팩토링 및 최적화
