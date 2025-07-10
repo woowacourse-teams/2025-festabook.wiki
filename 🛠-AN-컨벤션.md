@@ -1,4 +1,6 @@
 # 📝 안드로이드 개발 컨벤션
+본 컨벤션 문서는 [PRNDcompany/android-style-guide](https://github.com/PRNDcompany/android-style-guide)의 [Kotlin.md](https://github.com/PRNDcompany/android-style-guide/blob/main/Kotlin.md) 및 [Resource.md](https://github.com/PRNDcompany/android-style-guide/blob/main/Resource.md)를 기반으로 작성되었습니다.
+
 ## 1. 일반 원칙
 
 - **기존 컨벤션 유지**: 현재 문서에 명시된 모든 기존 컨벤션은 어떠한 경우에도 변경할 수 없습니다.
