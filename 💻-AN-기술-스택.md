@@ -19,7 +19,7 @@
      
 - **Target SDK (API 36 - Android 16)**
         
-    Google Play에 APK를 업로드하기 위해서는 **대상 API 수준 요구사항**을 충족해야 합니다. 현재 새로운 앱은 `API 34` 이상을 타겟팅해야 하는 정책을 따르며, Android는 새로운 버전이 출시될 때마다 보안 및 성능이 개선되어 사용자 경험이 향상됩니다. 이에 따라 사용자의 사용자 경험 개선을 위해 최신 API 수준을 타겟팅하는 것을 권고합니다.
+    Google Play에 APK를 업로드하기 위해서는 [대상 API 수준 요구사항](https://developer.android.com/google/play/requirements/target-sdk?hl=ko)을 충족해야 합니다. 현재 새로운 앱은 `API 34` 이상을 타겟팅해야 하는 정책을 따르며, Android는 새로운 버전이 출시될 때마다 보안 및 성능이 개선되어 사용자 경험이 향상됩니다. 이에 따라 사용자의 사용자 경험 개선을 위해 최신 API 수준을 타겟팅하는 것을 권고합니다.
 
     현재(2025년 7월 기준) 최신 개발 버전의 Android API가 `API 36`이기 때문에 해당 버전을 타겟팅했습니다.
 
