@@ -1,59 +1,20 @@
-<table style="width:100%">
-  <thead>
-    <tr>
-      <th style="width:14.28%">Backend</th>
-      <th style="width:14.28%">Backend</th>
-      <th style="width:14.28%">Backend</th>
-      <th style="width:14.28%">Backend</th>
-      <th style="width:14.28%">Android</th>
-      <th style="width:14.28%">Android</th>
-      <th style="width:14.28%">Android</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/soeun2537">
-          <img src="https://github.com/soeun2537.png" style="width:100%"/><br/>
-          미소
-        </a>
-      </td>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/changuii">
-          <img src="https://github.com/changuii.png" style="width:100%"/><br/>
-          부기
-        </a>
-      </td>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/taek2222">
-          <img src="https://github.com/taek2222.png" style="width:100%"/><br/>
-          비타
-        </a>
-      </td>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/eoehd1ek">
-          <img src="https://github.com/eoehd1ek.png" style="width:100%"/><br/>
-          후유
-        </a>
-      </td>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/oungsi2000">
-          <img src="https://github.com/oungsi2000.png" style="width:100%"/><br/>
-          밀러
-        </a>
-      </td>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/parkjiminnnn">
-          <img src="https://github.com/parkjiminnnn.png" style="width:100%"/><br/>
-          제이
-        </a>
-      </td>
-      <td align="center" style="width:14.28%">
-        <a href="https://github.com/etama123">
-          <img src="https://github.com/etama123.png" style="width:100%"/><br/>
-          타마
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+
+## Festabook ; 흩어진 정보를 하나로, 축제를 한 권에 담다 📖
+
+안녕하세요!
+우리 학교의 모든 정보를 한눈에 보고 싶어 하는 학생들과, 정보 전달에 어려움을 겪는 학생회를 위해 **Festabook**이 드디어 등장했습니다.
+
+### 학생들을 위한 **Festabook** 📚
+
+혹시 학교 공지사항, 동아리 모집, 축제 정보 등등 중요한 소식들을 여기저기 흩어져 있는 정보의 바다에서 헤매며 찾고 계셨나요? 
+
+카톡방, 에브리타임, 인스타그램... 경로가 너무 많아서 뭐가 진짜인지, 최신 정보인지 헷갈리셨죠?
+
+흩어진 정보들을 한곳에 모아 볼 수 있어요. 이제 더 이상 여러 앱을 오가며 헤맬 필요 없습니다. 가장 정확하고 신뢰할 수 있는 정보를 **Festabook**에서 바로 확인하세요!
+
+### 학생회를 위한 **Festabook** 📢
+
+학생회는 학생들에게 중요한 정보를 전달하기 위해 정말 많은 노력을 하죠. 여러 커뮤니티와 SNS에 일일이 정보를 올려야 하고, 중간에 많은 사람들을 거치다 보니 정보가 제대로 전달되었는지 파악하기도 어렵고, 빠르게 소식을 알리기도 힘들었을 거예요.
+
+**Festabook**은 학생회의 이런 어려움을 해결해 드립니다. 단 한 번의 게시로 모든 학생에게 정확한 정보를 효율적으로 전달할 수 있어요. 이제 정보 전달 유무를 일일이 확인할 필요 없이, 더 빠르고 정확하게 학생들과 소통할 수 있습니다.
+**Festabook**과 함께라면 우리 학교의 모든 소통이 더욱 쉽고 편리해집니다!
