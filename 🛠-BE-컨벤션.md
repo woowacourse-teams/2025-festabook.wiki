@@ -1,252 +1,349 @@
-## ✅ 글로벌 코드 컨벤션
+# 1. 글로벌 코드 컨벤션
 
-### Enum 네이밍
+### 1. Enum 네이밍
 
-- 관행과는 상관없이 해당 도메인에 어울리는 이름으로 이해하기 쉽게 작성(용어 사전에도 등록)
+1. 관행을 의식하지 않고 해당 도메인에 어울리는 이름으로 이해하기 쉽게 작성한다.
+    - 필요한 경우 용어 사전에도 등록한다.
 
-### 변수명 & 함수명 네이밍 규칙
+### 2. 변수 네이밍
 
-- **줄임말 절대 금지**: 최대한 명확하고 구체적으로 작성
+1. 줄임말을 사용하지 않는다.
 
-```java
-// o
-calculateTotalPrice();
+### 3. 메서드 네이밍
 
-// x
-calcTP()
-```
+1. 줄임말을 사용하지 않는다.
+2. 데이터를 확실하게 가져올 수 없고 호출자가 체크해야 한다면, **find** 접두사로 작성한다.
+    - ex) Optional: 호출자에게 존재 여부를 위임한다.
+3. 데이터를 확실하게 가져올 수 있을 때 접두사로 **get** 접두사로 작성한다.
 
-### final 키워드 사용 규칙
+### 3. final 키워드 사용
 
-- **필드 변수를 제외하고는 사용하지 않는다.**
+1. 클래스 필드 변수를 제외하고는 **`final`** 키워드를 ****사용하지 않는다.
 
-| 구분 | 내용 |
-|------|------|
-| 장점 | - 변수의 불변성 보장<br>- 코드의 안정성 향상 |
-| 단점 | - 가독성 저하 (특히 한 줄에 여러 개 있을 경우)<br>- Kotlin 도입 시 `val`, `var`로 대체 예정<br>- 불필요한 코드리뷰 비용 증가 |
+### 4. 어노테이션 순서
 
-### 어노테이션 순서
-
-- **컨트롤러는 스웨거를 하단으로 분리(컨트롤러 컨벤션 확인)**
-- 위에서 아래로 어노테이션 길이가 짧은 순서대로 배치 (피라미드 구조)
-
-```java
-@Slf4j
-@RestController
-@RequiredArgsConstructor
-@RequestMapping("/api/places")
-public class PlaceController { ... }
-```
-
-### 파라미터 순서
-
-- 실제 사용 순서 기준으로 작성
-
-```java
-
-public PlaceResponse a(String b, String c){
-    System.out.println(b);
-    System.out.println(c);
-}
-```
-
-### Bean 주입 방식
-
-| 항목 | 규칙 |
-| --- | --- |
-| 생성자 주입 | `@RequiredArgsConstructor` 사용으로 통일 |
-
-### 개행
-
-| 항목 | 규칙 |
-| --- | --- |
-| 빈 Record | 빈 레코드는 한 줄 개행한다. |
-| 클래스 | 클래스는 첫 줄 개행한다. |
-
-### 래퍼 타입 vs 원시 타입
-
-- null이 들어오지 않는다는 확신이 생긴다면, primitive type 사용 가능
-
-### 패키지 구조
-
-- **도메인 기준 분리**
-- **레이어 구분**
+1. 컨트롤러는 예외 사항이 존재하기 때문에 컨트롤러 섹션을 참고한다.
+2. 어노테이션의 순서는 상단에서 하단으로 어노테이션 길이가 짧은 순서대로 배치한다. 
+    - 피라미드 구조
     
+    ```java
+    @Slf4j
+    @RestController
+    @RequiredArgsConstructor
+    @RequestMapping("/api/places")
     ```
-    festival
-    - controller // 컨트롤러
-    - service // 서비스
-    - domain // 핵심 도메인
-    - infrastructure // 구현체들
-    - exception // 예외
-    - dto // dto
+    
+
+### 5. 파라미터 순서
+
+1. 실제 사용 순서대로 파라미터 순서를 정렬한다.
+    
+    ```java
+    public PlaceResponse a(String b, String c){
+    		System.out.println(b);
+    		System.out.println(c);
+    }
     ```
+    
 
-### 예외 처리
+### 6. Bean 주입 방식
 
-- 최상위 예외 `BusinessException` 를 각 도메인에서 상속한 커스텀 예외를 만들어 사용
+1. 생성자 주입은 lombok의 **`@RequiredArgsConstructor`** 를 사용한다.
 
-<br>
+### 7. 개행
 
-## ✅ Controller 컨벤션
+1. 빈 Record의 첫 줄은 개행한다.
+2. 클래스의 첫 줄은 개행한다.
+3. 한 줄에는 한개의 점만 올 수 있도록 2번째 점부터 개행한다.
+4. **`Stream()`** 은 예외적으로 3번을 회피할 수 있고 **`Stream()`** 다음에는 첫 줄을 개행한다.
+5. 아래 상황과 같은 닫는 괄호는 개행한다.
+    
+    아래 상황의 경우 아래 규칙으로 개행한다.
+    
+    ```java
+    // 이렇게 개행하지 않는다.
+    return new EventDayResponses(
+                    eventDays.stream()
+                            .map(EventDayResponse::from)
+                            .toList());
+    
+    // 이렇게 마지막 괄호와 세미콜론을 개행하여 작성한다.
+    return new EventDayResponses(
+                    eventDays.stream()
+                            .map(EventDayResponse::from)
+                            .toList()
+                    );
+    ```
+    
 
-### 응답 컨벤션
+### 8. 래퍼 타입 vs 원시 타입
 
-- ResponseEntity를 사용하지 않고 @ResponseStatus를 사용하여 Status code 정의
-- 200 OK도 명시적으로 작성
+1. 기본적으로 래퍼 타입을 사용한다.
+2. null이 들어오지 않는다는 확신이 생긴다면 primitive type 사용 한다.
 
-### API 엔드포인트 설계
+### 9. 패키지 구조
 
-- 도메인별로 명확하게 패키징
-- 엔드포인트 구조도 도메인 기반으로 명확히 구분
-- 지속적인 PR 리뷰를 통해 유지
-- 복수형으로 작성
+1. 아래 예시를 따라서 패키지 구조를 작성한다.
 
-### 메서드 파라미터 선언부 줄바꿈
+```
+festival
+- controller
+- service
+- domain
+- infrastructure // 구현체들
+- exception
+- dto
+```
 
-| 상황 | 작성 방식 |
-| --- | --- |
-| 파라미터가 없는 경우 | 그대로 작성 |
-| 파라미터가 있는 경우 | **파라미터 선언부부터 줄바꿈** |
+### 10. 예외 처리
+
+1. 최상위 예외인 **`BusinessException`** 를 각 도메인에서 상속한 커스텀 예외를 만들어 사용한다.
+
+# 2. Controller 컨벤션
+
+### 1. 응답
+
+1. ResponseEntity를 사용하지 않고 @ResponseStatus를 사용하여 status code를 정의한다.
+2. 200 OK도 명시적으로 작성한다.
+
+### 2. API 엔드포인트 네이밍
+
+1. 복수형으로 작성한다.
+
+### 3. 메서드 파라미터 선언부 줄바꿈
+
+1. 파라미터가 없는 경우 개행하지 않고 파라미터가 있는 경우 반드시 파라미터 선언부부터 개행한다.
+    
+    ```java
+    // 파라미터 없는 경우
+    @GetMapping("/search")
+    public ResponseEntity<List<Place>> searchPlaces() {
+    }
+    
+    // 파라미터 있는 경우
+    @GetMapping("/search")
+    public ResponseEntity<List<Place>> searchPlaces(
+        @RequestParam String keyword,
+        @RequestParam int page
+    ) {
+    }
+    ```
+    
+
+### 4. 어노테이션 순서
+
+1. 상단에는 컨트롤러 관련 어노테이션을 작성하고 하단에는 스웨거 관련 어노테이션을 작성한다.
+2. **메서드의 경우** 컨트롤러 관련 어노테이션에 대해 아래 두 가지의 컨벤션을 지키면서 작성한다.
+    - GetMapping()이 가장 상단에 작성한다.
+    - ResponseStatus()을 그 하단에 작성한다.
+        
+        ```java
+        @GetMapping("/{placeId}/announcements")
+        @ResponseStatus(HttpStatus.OK)
+        @Operation(summary = "특정 플레이스의 모든 공지 조회")
+        @ApiResponses(value = {
+                @ApiResponse(responseCode = "200", useReturnTypeSchema = true),
+        })
+        ```
+        
+3. 위의 두 가지 컨벤션에 해당하지 않는다면 **1. 글로벌 코드 컨벤션**을 지켜서 짧은 순서대로 작성한다. 
+
+# 3. API 문서 컨벤션
+
+
+### 1. Swagger
+
+1. Controller와 DTO에만 스웨거 관련 어노테이션을 작성한다.
+    - 인터페이스를 분리하여 작성하지 않는다.
+2. **`@Tag`** 와 **`@Operation`** 을 사용한다.
+
+# 4. DTO 컨벤션
+
+
+### 1. 네이밍
+
+1. 요청 DTO는 **`XXXRequest`** 로 작성한다.
+2. 응답 DTO는 **`XXXResponse`** 로 작성한다.
+3. 컬렉션으로 감싼 응답 DTO는 **`XXXResponses`** 로 작성한다.
+
+### 2. 선언
+
+1. DTO는 **`record`** 로 작성한다.
+2. 각 필드 변수는 매번 줄바꿈한다.
+3. 생성자 대신 정적 팩터리 메서드를 사용하여 생성한다.
+
+# 5. Entity 컨벤션
+
+
+### 1. 필드
+
+1. **createdAt**는 필드의 가장 마지막에 작성한다.
+2. id는 항상 래퍼타입을 사용한다.
+
+### 2. EqualsHashCode 여부
+
+1. 사용하지 않고 사용 시점이 왔을 때 의논하도록 한다.
+
+### 3. 생성자 규칙
+
+1. Builder 패턴은 사용하지 않는다.
+2. id 없는 생성자를 직접 만들어서 사용한다.
+3. 모든 매개변수를 개행하여 작성한다.
+    - 컨트롤러와 동일하게 작성한다.
+        
+        ```java
+        public Place(
+                String title, 
+                String description, 
+                PlaceCategory category, 
+                String location,
+                String host,
+                LocalTime startTime, 
+                LocalTime endTime
+        ) {
+            this.title = title;
+            this.description = description;
+            this.category = category;
+            this.location = location;
+            this.host = host;
+            this.startTime = startTime;
+            this.endTime = endTime;
+        }
+        ```
+        
+
+### 4. DB 컬럼 타입
+
+1. 문자열 타입으로는 **`VARCHAR`** 를 사용하고 추후 **`TEXT`** 를 사용할 일이 있다면 의논한다.
+
+### 5. Repository 네이밍
+
+1. repository은 **`XXXJpaRepository`** 로 작성한다.
+
+# 6. 테스트 코드 컨벤션
+
+
+### 1. 테스트 코드 작성 대상
+
+1. service, repository, 도메인 로직은 단위 테스트로 작성한다.
+2. **`RestAssured`** 를 사용하여 API를 테스트한다.
+
+### 2. 테스트 코드 작성 컨벤션
+
+1. **`@DisplayName`** 은 사용하지 않는다.
+2. 테스트 메서드는 한글로 작성한다.
+3. 테스트 메서드가 숫자로 시작한다면 `_` 로 시작한다.
+4. 테스트 클래스에는 `@DisplayNameGeneration(DisplayNameGenerator.ReplaceUnderscores.class)` 를 작성한다.
+5. 테스트하려는 메서드마다 `@Nested` 를 작성한다.
+6. `@Nested` 클래스 명은 테스트하려는 메서드 명과 동일하게 작성한다.
+7. 테스트 메서드 명은 `성공 - 사유/조건`, `실패 - 사유` 로 작성한다.
+8. 테스트 결과 값과 기댓값 변수의 이름은 `expected` , `result` 로 작성한다.
+9. 모킹과 모킹된 객체 주입은 `@Mock` , `@InjectMocks` 를 사용한다.
+
+### 3. 개행
+
+1. **Mockito.give()**뒤 ****첫 점부터 개행한다.
+2. **`assertThat()`**은 다음의 규칙으로 개행한다.
+    
+    ```java
+    // 기본적으로 하나의 체이닝은 개행하지 않는다.
+    assertThat(responses.eventDays()).hasSize(2);
+    
+    // 만약, 한 줄 길이가 넘어간다면 개행한다.
+    assertThat(responses.eventDays().get(0).date()) 
+    .isEqualTo(LocalDate.of(2025, 10, 26));
+    
+    // 만약, 여러개의 체이닝인 경우 개행한다. (극단적 예시)
+    assertThat(~~)
+    		.hasSize()
+    		.hasEmpty();
+    ```
+    
+
+### 4. Test Fixture
+
+1. 클래스 네이밍은 **`XXXFixture`** 로 작성한다.
+2. 메서드 네이밍은 접두사 **`create`** 로 작성하고 오버로딩한다.
+3. 모든 값들을 상단에 필드 변수로 작성한다.
+4. 만약, 랜덤 값을 가진 TestFixture가 필요하다면 그때 다시 논의한다. 상황에 따라 결정할 것이다.
 
 ```java
-// 파라미터 없는 경우
-@GetMapping("/search")
-public ResponseEntity<List<Place>> searchPlaces() {
-}
+public class PlaceFixture {
 
-// 파라미터 있는 경우
-@GetMapping("/search")
-public ResponseEntity<List<Place>> searchPlaces(
-    @RequestParam String keyword,
-    @RequestParam int page
-) {
+    private static final String DEFAULT_TITLE = "기본 제목";
+    private static final String DEFAULT_DESCRIPTION = "기본 설명";
+    private static final PlaceCategory DEFAULT_CATEGORY = PlaceCategory.BOOTH;
+    private static final String DEFAULT_LOCATION = "기본 장소";
+    private static final String DEFAULT_HOST = "기본 주최";
+    private static final LocalTime DEFAULT_START_TIME = LocalTime.of(10, 0);
+    private static final LocalTime DEFAULT_END_TIME = LocalTime.of(18, 0);
+
+    public static Place create() {
+        return new Place(
+                DEFAULT_TITLE,
+                DEFAULT_DESCRIPTION,
+                DEFAULT_CATEGORY,
+                DEFAULT_LOCATION,
+                DEFAULT_HOST,
+                DEFAULT_START_TIME,
+                DEFAULT_END_TIME
+        );
+    }
+
+    public static Place create(String title) {
+        return new Place(
+                title,
+                DEFAULT_DESCRIPTION,
+                DEFAULT_CATEGORY,
+                DEFAULT_LOCATION,
+                DEFAULT_HOST,
+                DEFAULT_START_TIME,
+                DEFAULT_END_TIME
+        );
+    }
+
+    public static Place create(String title, PlaceCategory category, String location) {
+        return new Place(
+                title,
+                DEFAULT_DESCRIPTION,
+                category,
+                location,
+                DEFAULT_HOST,
+                DEFAULT_START_TIME,
+                DEFAULT_END_TIME
+        );
+    }
+
+    public static Place createCustom(
+            String title,
+            String description,
+            PlaceCategory category,
+            String location,
+            String host,
+            LocalTime startTime,
+            LocalTime endTime
+    ) {
+        return new Place(title, description, category, location, host, startTime, endTime);
+    }
 }
 ```
 
-<br>
-
-## ✅ API 문서 컨벤션
-
-### Swagger
-
-| 항목 | 규칙 |
-| --- | --- |
-| 작성 대상 | Controller, DTO만 작성 (인터페이스 분리하지 않음) |
-| 작성 방식 | `@Tag`, `@Operation` 사용 |
-
-<br>
-
-## ✅ DTO 컨벤션
-
-### 네이밍
-
-| 항목 | 네이밍 규칙 |
-| --- | --- |
-| 요청 DTO | `~Request` (`ex. PlaceCreateRequest`) |
-| 응답 DTO | `~Response` (`ex. PlaceResponse`) |
-| 리스트 응답 DTO | `~Responses`로 감싸는 클래스 사용 (`ex. PlaceResponses`) |
-
-### 선언
-
-| 항목 | 규칙 |
-| --- | --- |
-| DTO 선언 방식 | `record` 사용으로 통일 |
-| 필드 개행 여부 | 각 필드마다 줄바꿈하여 선언 |
-| 정적 팩토리 메서드 | DTO 내부에서 `정팩메` 사용 |
-
-<br>
-
-## ✅ Entity 컨벤션
+# 7. 설정 정보 컨벤션
 
 
-### Equals HashCode 여부
+### 1. application 설정
 
-| 항목 | 결정 사항 |
-| --- | --- |
-| `@EqualsAndHashCode` 사용 여부 | 기본적으로 사용하지 않음 |
+- `application.yml` 을 사용하고 `properties`는 사용하지 않는다.
 
-### ID 타입 전략
+### 2. env 설정
 
-| 항목 | 규칙 |
-| --- | --- |
-| ID 값 타입 | 래퍼 객체(Primitive Wrapper or VO) 사용 |
+1. 처음에는 .env로 관리한다.
+2. 이후 필요성이 느껴진다면 Spring Cloud Config 사용을 의논한다.
 
-### 생성자 규칙
-
-- Builder 패턴 사용 금지
-- id 없는 생성자를 직접 만들어서 사용
-
-### DB 컬럼 타입
-
-| 항목 | 기본 선택 |
-| --- | --- |
-| 문자열 타입 | `VARCHAR` 사용, 추후 문제가 생긴다면 `TEXT`  학습 후  고려 |
-
-### Repository 네이밍
-
-| 항목 | 네이밍 규칙 |
-| --- | --- |
-| Repository 클래스 명 | **`~JpaRepository`** 로 통일 (`ex. PlaceJpaRepository`) |
-
-<br>
-
-## ✅ 테스트 코드 컨벤션
+# 8. 운영/테스트 환경 컨벤션
 
 
-### 작성 대상 유형
+### 1. 환경 분리 전략
 
-| 테스트 유형 | 대상 |
-| --- | --- |
-| 단위 테스트 | 서비스, 레포지토리, 도메인 로직 |
-| 인수 테스트 | 전체 기능 흐름 검증 |
-
-### 테스트 코드 작성 컨벤션
-
-| 항목 | 규칙 |
-| --- | --- |
-| `@DisplayName` 사용 여부 | 사용하지 않음 |
-| 테스트 메서드 이름 | 한글 사용 권장 (`ex. 부스를_조회한다`) |
-| 숫자로 시작 시 | 맨 앞 `_` 사용 가능 (`ex. _1000원_초과시_오류가 발생한다`) |
-| 언더바를 제거해주는 어노테이션 사용 | 테스트 클래스에 `@DisplayNameGeneration(DisplayNameGenerator.ReplaceUnderscores.class)` 추가 |
-| `@Nested` 사용 여부 | 모든 계층(Service, Repository, 인수 테스트)에 사용 |
-| `Nested` 클래스명 | 대상 메서드명 그대로 (`class getEventDays`) |
-| 테스트 메서드명 | 클래스: 명사, 메서드: 동사 |
-| 예시 | - `성공`<br> - `성공 - 조건` <br> - `예외 - 사유` |
-| 테스트 결과 값, 기댓값 변수 네이밍 (when 절) | expected - result |
-| 모킹 | mock() 메서드 대신 `@Mock`, `@InjectMock` 사용 |
-
-<br>
-
-## ✅ application 설정 정보 컨벤션
-
-### 설정 파일 포맷
-
-- `application.yml` 사용 (vs properties는 사용하지 않음)
-
-<br>
-
-## ✅ 운영/테스트 환경 컨벤션
-
-### 환경 분리 전략
-
-- **현재**: 통합 환경 사용
-- **추후**: 테스트 / 운영 환경 분리 예정
-
-### AWS 인프라 도입 시점
-
-- **가능한 빠르게** 도입 권장
-
-### 설정 정보 관리 방법(.env)
-
-- 처음에는 .env로 관리하고
-- 이후 Spring Cloud Config 고려
-
-<br>
-
-## ✅ 기술 스택 유지 전략
-
-- **1단계**: 기능 구현 우선
-- **2단계**: 이후 리팩토링 및 최적화
-
-→ 기술 도입 문서화
+1. **현재**: 통합 환경 사용
+2. **추후**: 테스트 / 운영 환경 분리 예정
