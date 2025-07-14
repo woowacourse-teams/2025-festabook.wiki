@@ -1,5 +1,7 @@
 # 1. 글로벌 코드 컨벤션
 
+
+
 ### 1. Enum 네이밍
 
 1. 관행을 의식하지 않고 해당 도메인에 어울리는 이름으로 이해하기 쉽게 작성한다.
@@ -75,6 +77,7 @@
                     );
     ```
     
+6. 인터페이스에 내용이 있다면 첫 줄을 개행한다.
 
 ### 8. 래퍼 타입 vs 원시 타입
 
@@ -100,6 +103,8 @@ festival
 1. 최상위 예외인 **`BusinessException`** 를 각 도메인에서 상속한 커스텀 예외를 만들어 사용한다.
 
 # 2. Controller 컨벤션
+
+
 
 ### 1. 응답
 
@@ -151,6 +156,7 @@ festival
 # 3. API 문서 컨벤션
 
 
+
 ### 1. Swagger
 
 1. Controller와 DTO에만 스웨거 관련 어노테이션을 작성한다.
@@ -160,25 +166,36 @@ festival
 # 4. DTO 컨벤션
 
 
+
 ### 1. 네이밍
 
 1. 요청 DTO는 **`XXXRequest`** 로 작성한다.
 2. 응답 DTO는 **`XXXResponse`** 로 작성한다.
 3. 컬렉션으로 감싼 응답 DTO는 **`XXXResponses`** 로 작성한다.
+4. responses의 필드는 **`responses`** 로 작성한다.
 
 ### 2. 선언
 
 1. DTO는 **`record`** 로 작성한다.
 2. 각 필드 변수는 매번 줄바꿈한다.
 3. 생성자 대신 정적 팩터리 메서드를 사용하여 생성한다.
+4. **`organizationId`** 는 응답으로 작성하지 않는다.
 
 # 5. Entity 컨벤션
+
 
 
 ### 1. 필드
 
 1. **createdAt**는 필드의 가장 마지막에 작성한다.
 2. id는 항상 래퍼타입을 사용한다.
+3. 연관관계는 id만 작성하지 않고 entity의 연관관계를 매핑하는 정보까지 작성한다.
+    
+    ```java
+    private Long organizationId // x
+    private Organization organization // o
+    ```
+    
 
 ### 2. EqualsHashCode 여부
 
@@ -220,7 +237,12 @@ festival
 
 1. repository은 **`XXXJpaRepository`** 로 작성한다.
 
+### 6. 기능
+
+1. 정렬은 repository 혹은 service에 스스로 판단한 기준에 따라 작성한다.
+
 # 6. 테스트 코드 컨벤션
+
 
 
 ### 1. 테스트 코드 작성 대상
@@ -323,12 +345,24 @@ public class PlaceFixture {
             LocalTime startTime,
             LocalTime endTime
     ) {
-        return new Place(title, description, category, location, host, startTime, endTime);
+        return new Place(
+		        title,
+	         description, 
+	         category, 
+	         location, 
+	         host, 
+	         startTime, 
+	         endTime
+         );
     }
 }
 ```
 
+1. 다른 Fixture를 사용할 때도 정적 필드로 선언한다.
+2. 나머지는 줄이 넘어갔을 때 개행한다.
+
 # 7. 설정 정보 컨벤션
+
 
 
 ### 1. application 설정
@@ -341,6 +375,7 @@ public class PlaceFixture {
 2. 이후 필요성이 느껴진다면 Spring Cloud Config 사용을 의논한다.
 
 # 8. 운영/테스트 환경 컨벤션
+
 
 
 ### 1. 환경 분리 전략
