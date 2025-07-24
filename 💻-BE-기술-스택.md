@@ -93,7 +93,7 @@
 
 ### FCM (Firebase Cloud Messaging)
 
-![image.png](attachment:69063e84-d759-43a5-91a4-28fc0ca67dea:image.png)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c10c6f61-951e-4b6b-9f41-3e4a34a127dc" />
 
 - FCM은 Android, iOS, Web 등 다양한 플랫폼을 지원하는 범용 푸시 알림 서비스이다. 현재 서비스는 Android 기반이지만, 향후 iOS 확장도 고려하고 있어 iOS 전용인 APNs, 웹 전용 Web Push, IoT 특화 MQTT, 네이티브 구현이 필요한 WebSocket 등은 방향성과 맞지 않았다.
 - 또한 FCM은 단순한 Token 방식 외에도 Topic 기능을 제공해, 사용자 그룹을 주제별로 구분하고 선택적으로 메시지를 보낼 수 있다. 이를 통해 특정 대학교나 부스를 구독한 사용자에게만 알림을 전송하는 구조를 구현할 수 있다.
