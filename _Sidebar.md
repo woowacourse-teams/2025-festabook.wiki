@@ -16,6 +16,7 @@
 
 - [🛠 AN 컨벤션](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%9B%A0-AN-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [💻 AN 기술 스택](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%92%BB-AN-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [💻 AN 테스트 전략 및 컨벤션](https://github.com/woowacourse-teams/2025-festabook/wiki/%5BAN%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
 - [👀 코드 리뷰 프로세스](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%91%80-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
 
 ## 📄 Materials
