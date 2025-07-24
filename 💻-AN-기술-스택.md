@@ -118,6 +118,7 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
 ## Messaging & Push Notification
 ### Firebase Cloud Messaging (FCM)
 - **선정 이유** 
+
     **FCM**은 Google이 제공하는 강력한 클라우드 메시징 솔루션으로, 대규모 사용자에게 안정적이고 효율적인 푸시 알림 전송을 보장합니다.    
     Firebase Analytics 등 다른 Firebase 서비스와의 손쉬운 통합을 통해 개발 편의성을 높이고, 일관된 사용자 경험 분석 및 문제 해결 환경을 제공합니다.    
     Android OS 수준에서 최적화되어 있어, 푸시 알림 수신 시 기기의 배터리 소모를 최소화하여 사용자에게 부담을 주지 않습니다.     
