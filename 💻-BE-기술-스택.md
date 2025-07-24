@@ -28,7 +28,7 @@
 
 ### MySQL
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/bc70f889-2871-4cf5-9bf7-77fbc403ffb7" />
+<img width="700" alt="스크린샷 2025-07-24 오후 9 42 47" src="https://github.com/user-attachments/assets/6dccee40-8879-45bd-97f9-62b3c306c02c" />
 
 - 다른 DB와의 비교
     - 본 서비스는 읽기 요청이 중심인 구조로, 쓰기 성능과 확장성에 강점을 가진 PostgreSQL보다는 MySQL의 성능 특성과 더 잘 부합한다.
