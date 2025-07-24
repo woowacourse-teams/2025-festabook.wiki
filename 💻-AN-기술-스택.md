@@ -103,6 +103,12 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
    
     RecyclerView와 함께 쉽게 사용 가능하며, 갱신 로직도 간결하게 구현할 수 있습니다.
 
+
+### NaverMap SDK
+- **선정 이유**
+    타 지도 앱 대비 미려한 디자인을 가집니다   
+    다양한 커스터마이징 api를 제공하여 간단하게 구현할 수 있습니다   
+
 ## Async Programming
 
 ### Coroutines
@@ -136,3 +142,13 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
     - **MockK**
         
         Kotlin 친화적인 모킹 라이브러리로, 테스트 시 외부 의존성을 격리하고 특정 행동을 모의(mock)함으로써, 단위 테스트를 더 쉽고 효과적으로 작성할 수 있게 합니다.
+
+
+## Distribution
+
+### Firebase App Distribution
+
+- **선정 이유**:   
+
+간편하고 빠른 배포 (Fast and Flexible Distribution)   
+개발자는 APK (Android) 또는 AAB (Android App Bundle) / IPA (iOS) 파일을 Firebase 콘솔에 간단히 업로드하여 새 빌드를 배포할 수 있습니다.  
