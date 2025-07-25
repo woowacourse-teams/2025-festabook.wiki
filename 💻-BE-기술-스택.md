@@ -16,9 +16,9 @@
 
 ### Spring
 
-<img width="600" height="412" alt="image" src="https://github.com/user-attachments/assets/88ed769c-5ccd-4ae3-87fc-7d7e111f870d" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/88ed769c-5ccd-4ae3-87fc-7d7e111f870d" />
 
-<img width="600" height="412" alt="image" src="https://github.com/user-attachments/assets/7e695e0a-bc54-4a28-a7a0-1cd14cbbf506" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/7e695e0a-bc54-4a28-a7a0-1cd14cbbf506" />
 
 - Java를 선택한 현 시점에서, Spring은 Java 기반 웹 애플리케이션에서 사실상 표준 웹 프레임워크로 자리 잡고 있어 선택했다.
 - Spring Security, Spring Data 등 다양한 공식 프로젝트가 존재해 보안, 데이터 처리 등 핵심 기능을 손쉽게 확장할 수 있다.
