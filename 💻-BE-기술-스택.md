@@ -16,9 +16,9 @@
 
 ### Spring
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/88ed769c-5ccd-4ae3-87fc-7d7e111f870d" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/0030e399-fe9e-4e70-9485-a438c4d5f684" />
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/7e695e0a-bc54-4a28-a7a0-1cd14cbbf506" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f64c9979-0c14-4ae0-8e3f-7a6b71624eed" />
 
 - Java를 선택한 현 시점에서, Spring은 Java 기반 웹 애플리케이션에서 사실상 표준 웹 프레임워크로 자리 잡고 있어 선택했다.
 - Spring Security, Spring Data 등 다양한 공식 프로젝트가 존재해 보안, 데이터 처리 등 핵심 기능을 손쉽게 확장할 수 있다.
@@ -37,8 +37,11 @@
 
 <img width="700" alt="웹 프레임워크 트랜드" src="https://github.com/user-attachments/assets/6dccee40-8879-45bd-97f9-62b3c306c02c" />
 
-<img width="600" height="412" alt="image" src="https://github.com/user-attachments/assets/68c467df-690f-44c8-97a4-3ecb0d967076" />
-<img width="600" height="412" alt="image" src="https://github.com/user-attachments/assets/2bb776e6-fe9e-428d-bacd-224e18f66f88" />
+<br>
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/782bd1b2-a290-45b4-890b-540792373fde" />
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/415e376e-95a3-4e59-b18a-613576daa126" />
 
 - 다른 DB와의 비교
     - 본 서비스는 읽기 요청이 중심인 구조로, 쓰기 성능이 비교적 강점인 PostgreSQL보다는 MySQL의 성능 특성과 더 잘 부합한다.
