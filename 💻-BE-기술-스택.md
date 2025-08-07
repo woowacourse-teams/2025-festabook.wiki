@@ -83,6 +83,11 @@
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/b77647be-f4e1-4bc6-963d-ac41b8d0ac77" />
 
+아마존 리눅스와 우분투 벤치마크 비교 [참고](https://technicalustad.com/amazon-linux-vs-ubuntu/)
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/4b4faba2-1087-4ee2-880d-367a23cd57f1" />
+
+
 ### Ubuntu
 
 - OS선택지는 우분투, 데비안, LHEL, Amazon Linux를 고려했습니다.
