@@ -11,7 +11,7 @@
 - [🛠 BE 컨벤션](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%9B%A0-BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [💻 BE 기술 스택](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%92%BB-BE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [👀 코드 리뷰 프로세스](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%91%80-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
-- [🥷 백엔드 무중단 데이터베이스 마이그레이션 전략](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%A5%B7-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EC%A0%84%EB%9E%B5)
+- [🥷 백엔드 데이터베이스 무중단 마이그레이션 전략](https://github.com/woowacourse-teams/2025-festabook/wiki/%F0%9F%A5%B7-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EC%A0%84%EB%9E%B5)
 
 ## 🤖 Android
 
