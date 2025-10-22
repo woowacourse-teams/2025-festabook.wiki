@@ -109,7 +109,7 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
     타 지도 앱 대비 미려한 디자인을 가집니다   
     다양한 커스터마이징 api를 제공하여 간단하게 구현할 수 있습니다
 
-### Lottie 
+### Lottie, Shimmer
 - **선정 이유**
     애니메이션 속성(재생, 정지, 반복 등)을 코드로 유연하게 제어할 수 있습니다.
     
@@ -158,3 +158,16 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
 
 간편하고 빠른 배포 (Fast and Flexible Distribution)   
 개발자는 APK (Android) 또는 AAB (Android App Bundle) / IPA (iOS) 파일을 Firebase 콘솔에 간단히 업로드하여 새 빌드를 배포할 수 있습니다.  
+
+## Dependecy Injection
+
+### Metro
+- **선정 이유**:   
+
+향후 KMP, 혹은 CMP로 마이그레이션을 대비하여 공식적으로 MultiPlatform을 지원하는 라이브러리를 선택했습니다.   
+현재 MultiPlatform 환경에서 주로 쓰이는 Koin은 컴파일 타임 검증을 제공하지만 실제 의존성 주입은 런타임에서 수행하는 한계가 있습니다.    
+Metro는 Dagger 기반의 라이브러리로, 컴파일 타임에 모든 의존성 주입을 수행합니다.   
+
+또한 Metro는 kapt/ksp를 사용하지 않고 자체 컴파일러 플러그인을 사용하여 Anvil / Kotlin Injection 대비 30-70% 빌드 속도가 더 빠릅니다.   
+참고 : https://zacsweers.github.io/metro/latest/performance/
+
