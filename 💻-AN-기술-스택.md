@@ -1,5 +1,22 @@
 _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스택은 본 문서에 추가 및 업데이트됩니다._
 
+## 한 눈에 보기
+
+구분 | 사용 기술
+-- | --
+Language | Kotlin, XML, Jetpack Compose
+Android API Level | Minimum 28, Target 36
+Architecture | MVVM
+Network | Retrofit, OkHttp Interceptor
+Libraries | NaverMap SDK, Kotlinx Serialization, Coil, ViewPager2, TabLayout, SwipeRefreshLayout, Lottie, Shimmer
+Async | Coroutines, Flow
+Messaging & Push Notification | Firebase Cloud Messaging (FCM)
+Logging | Timber, Firebase Analytics, Firebase Crashtics
+Test | Junit5, Mockk
+Distribution | Google Play Console
+Dependency Injection | Metro
+
+
 ## Language
 
 ### Kotlin
@@ -39,8 +56,7 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
     
     `AAC ViewModel`을 통해 UI의 수명 주기에 안전하게 데이터를 관리할 수 있고, 구성 변경에도 대응하기 용이합니다.
     
-
-## Libraries
+## Network
 
 ### Retrofit
 
@@ -56,6 +72,8 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
 - **선정 이유**
     
     Retrofit의 기반이 되는 OkHttp의 Interceptor 기능을 활용하여, 네트워크 요청/응답에 대한 로깅, 인증 토큰 추가, 캐싱 처리 등 공통적인 네트워크 작업을 중앙에서 효율적으로 처리할 수 있습니다
+
+## Libraries
     
 
 ### Kotlinx Serialization
@@ -89,13 +107,6 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
 
     스와이프를 통한 화면 전환을 제공합니다.
 
-### Timber
-
-- **선정 이유**
-    
-    클래스 이름을 기반으로 자동으로 tag를 생성하기 때문에 수동으로 생성할 필요가 없습니다.
-
-    APP APK 릴리즈 할 때 로그 출력을 방지할 수 있습니다.
 ### SwipeRefreshLayout
 - **선정 이유**
 
@@ -127,6 +138,16 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
     
     수명 주기 인식을 통해 메모리 누수를 방지할 수 있습니다.
 
+## Logging
+
+### Timber
+
+- **선정 이유**
+    
+    클래스 이름을 기반으로 자동으로 tag를 생성하기 때문에 수동으로 생성할 필요가 없습니다.
+
+    APP APK 릴리즈 할 때 로그 출력을 방지할 수 있습니다.
+
 ## Messaging & Push Notification
 ### Firebase Cloud Messaging (FCM)
 - **선정 이유** 
@@ -152,12 +173,6 @@ _프로젝트 진행에 따라 새롭게 도입되거나 변경되는 기술 스
 
 ## Distribution
 
-### Firebase App Distribution
-
-- **선정 이유**:   
-
-간편하고 빠른 배포 (Fast and Flexible Distribution)   
-개발자는 APK (Android) 또는 AAB (Android App Bundle) / IPA (iOS) 파일을 Firebase 콘솔에 간단히 업로드하여 새 빌드를 배포할 수 있습니다.  
 
 ## Dependecy Injection
 
