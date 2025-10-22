@@ -9,7 +9,7 @@ Android API Level | Minimum 28, Target 36
 Architecture | MVVM
 Network | Retrofit, OkHttp Interceptor
 Libraries | NaverMap SDK, Kotlinx Serialization, Coil, ViewPager2, TabLayout, SwipeRefreshLayout, Lottie, Shimmer
-Async | Coroutines, Flow
+Async | Coroutines, Flow, LiveData
 Messaging & Push Notification | Firebase Cloud Messaging (FCM)
 Logging | Timber, Firebase Analytics, Firebase Crashtics
 Test | Junit5, Mockk
@@ -74,7 +74,6 @@ Dependency Injection | Metro
     Retrofit의 기반이 되는 OkHttp의 Interceptor 기능을 활용하여, 네트워크 요청/응답에 대한 로깅, 인증 토큰 추가, 캐싱 처리 등 공통적인 네트워크 작업을 중앙에서 효율적으로 처리할 수 있습니다
 
 ## Libraries
-    
 
 ### Kotlinx Serialization
 
@@ -138,6 +137,14 @@ Dependency Injection | Metro
     
     수명 주기 인식을 통해 메모리 누수를 방지할 수 있습니다.
 
+### Flow
+- **선정 이유**
+    Flow에서 제공하는 debounce 기능을 활용하며, Jetpeck Compose와의 원활한 통합을 위해 사용되하였습니다.
+
+### LiveData
+- **선정 이유**
+    Android 생명주기를 인식하여 리소스 자동 정리가 가능하며, MVVM의 Observer 패턴을 활용하기 위해 Jetpack에서 공식적으로 제공합니다. 
+
 ## Logging
 
 ### Timber
@@ -147,6 +154,20 @@ Dependency Injection | Metro
     클래스 이름을 기반으로 자동으로 tag를 생성하기 때문에 수동으로 생성할 필요가 없습니다.
 
     APP APK 릴리즈 할 때 로그 출력을 방지할 수 있습니다.
+
+### Firebase Analytics
+
+- **선정 이유**
+    
+    Google Analytics의 통합, 추후 BigQuery 연동에 대비하여 로그 원시데이터를 별도의 서버 없이 다룰 수 있습니다. 
+    Google에서 제공하는 SDK가 강력합니다
+
+### Firebase Crashlytics
+
+- **선정 이유**
+
+    간편한 설정으로 앱이 비정상 종료가 되었을 때 즉시 개발자에게 알릴 수 있으며, 
+    비정상 종료가 발생한 사용자의 기종, 여유 RAM, 여유 저장공간 등의 부가적인 정보까지 자동으로 수집합니다
 
 ## Messaging & Push Notification
 ### Firebase Cloud Messaging (FCM)
@@ -173,10 +194,17 @@ Dependency Injection | Metro
 
 ## Distribution
 
+### Google Play Store
+
+- **선정 이유**:   
+    
+    Android 생태계에서 가장 크며, 유저 MAU, 설치된 사용자 수와 같은 간단한 통계를 제공합니다. 
+    자체적으로 제공하는 콘솔에서 간편하게 앱을 배포할 수 있습니다
 
 ## Dependecy Injection
 
 ### Metro
+
 - **선정 이유**:   
 
 향후 KMP, 혹은 CMP로 마이그레이션을 대비하여 공식적으로 MultiPlatform을 지원하는 라이브러리를 선택했습니다.   
